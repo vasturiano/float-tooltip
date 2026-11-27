@@ -1,4 +1,6 @@
-import { ReactHTMLElement } from 'react';
+import type { ReactElement } from 'react';
+
+type TooltipContent = HTMLElement | ReactElement | string | boolean | null;
 
 type ConfigOptions = {
   style: {};
@@ -7,8 +9,8 @@ type ConfigOptions = {
 declare class Tooltip {
   constructor(element: HTMLElement, configOptions?: ConfigOptions);
 
-  content(): string | boolean;
-  content(content: HTMLElement | ReactHTMLElement<HTMLElement> | string | boolean | null): Tooltip;
+  content(): TooltipContent;
+  content(content: TooltipContent): Tooltip;
   offsetX(): number | string | null;
   offsetX(offset: number | string | null): Tooltip;
   offsetY(): number | string | null;
