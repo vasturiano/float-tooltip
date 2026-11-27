@@ -40,6 +40,7 @@
   },
   "dependencies": {
     "d3-selection": "2 - 3",
+    "dompurify": "3",
     "kapsule": "^1.16",
     "preact": "11"
   },
